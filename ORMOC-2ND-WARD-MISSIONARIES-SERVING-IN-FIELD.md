@@ -189,50 +189,5 @@ ng
 Philippines Naga Mission 🇵🇭 
 ![chin_up_by_kokecit_derq42w-fullview](https://github.com/ormoc2ndward/missionaries/assets/147830007/58b9b789-7de0-49e1-af4d-c30442f2df91)
 
-____________________________________________________________________________________________________
-
-10-23-2023
-
-SISTER CANDELARIO
-
-
-📣 下午好！
-
-This week was pretty packed because of exchanges, district attack, baptisms and just the usual missionary stresses. 🫠 But even with all the stuff we had to do, at the end of the day you still feel satisfied knowing that you did work in the Lord's vineyard. 
-
-
-Here's a few lines from Elder W. Mark Bassett's talk last April 2023:
-
-"My impression is that the Savior expects us to do all we can do, and He will do what only He can do.
-
-We know that “faith [in the Lord Jesus Christ] is a principle of action” and “miracles do not produce faith, but strong faith is developed by obedience to the gospel of Jesus Christ. In other words, faith comes by righteousness.” As we strive to act righteously by making and keeping sacred covenants and applying the doctrine of Christ in our lives, our faith will not only be sufficient to carry us to the fourth day, but with the Lord’s help we will also be capable of moving stones that are in our path, arising from despair, and loosening ourselves of all that binds us. While the Lord expects us to “do all things that lie in our power,” remember that He will provide needed help in all these things as we trust in Him." 😊
-
-
-
-Btw, every photo has emoji captions so be warned. 😆
-
-
-
-Kitakits next time,
-
-Sister Candelario 
-
-![1000004303](https://github.com/ormoc2ndward/missionaries/assets/147830007/78ec8966-012c-4a57-a456-0465983647ce)
-![1000004231](https://github.com/ormoc2ndward/missionaries/assets/147830007/9cb10bc7-618b-408a-ad4a-323f1215e7a0)
-![1000004230](https://github.com/ormoc2ndward/missionaries/assets/147830007/9d3c7c35-aa87-42f9-a094-b2b9a90158b8)
-![1000004225](https://github.com/ormoc2ndward/missionaries/assets/147830007/b62d1ca1-59d0-4cb2-a3f6-792088b85523)
-![1000004222](https://github.com/ormoc2ndward/missionaries/assets/147830007/86657380-31f7-42e2-8374-bce53904b30a)
-![1000004245](https://github.com/ormoc2ndward/missionaries/assets/147830007/e9b18e8c-b9c4-4d08-aac5-8fe997e677ad)
-![1000004247](https://github.com/ormoc2ndward/missionaries/assets/147830007/fea18de5-1b5d-41af-8876-6e72fed7cb35)
-![1000004251](https://github.com/ormoc2ndward/missionaries/assets/147830007/7fab1bc1-c4f7-4923-a574-9375e650d08e)
-![1000004299](https://github.com/ormoc2ndward/missionaries/assets/147830007/cae591f5-e418-4c7f-b1d0-73539847308e)
-![1000004252](https://github.com/ormoc2ndward/missionaries/assets/147830007/1b1d8a48-f64b-48b7-adb5-f9c614e23574)
-![1000004305](https://github.com/ormoc2ndward/missionaries/assets/147830007/70c03430-3b7f-4880-b2ee-b73212f7b94a)
-![1000004319](https://github.com/ormoc2ndward/missionaries/assets/147830007/ddb5299a-35c0-4660-a0d0-ab66c3fef340)
-![1000004320](https://github.com/ormoc2ndward/missionaries/assets/147830007/124b7c4a-4f4f-40e7-8a4d-62e08abb32bb)
-![1000004329](https://github.com/ormoc2ndward/missionaries/assets/147830007/7406798f-2cd1-43c8-a4d6-e16a9ef7564a)
-![1000004332](https://github.com/ormoc2ndward/missionaries/assets/147830007/15f28981-a051-411c-b264-3644ab8e3bb7)
-![1000004334](https://github.com/ormoc2ndward/missionaries/assets/147830007/fdf0b60e-082e-4560-9cbf-b25eab966a05)
-
 
 
