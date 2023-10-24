@@ -120,11 +120,119 @@ Sooo pictures nalang po. With captions. Parang mahaba talaga toh and within sa p
 Throughout the past few weeks 
 
 🌟 🤩 ⭐️ 🌠 💫 ✡️ 🥰 💞 👌 
-
 Sept. 25 - Oct. 1 (gold 🫠 nothing)
-![20231001_224719](https://github.com/ormoc2ndward/missionaries/assets/147830007/74ec1dee-aec3-4036-a171-e074850a7eb3)
-
 Pday mining for gold ✨️ (foolsgold) lang nahanap namin not sure sa spelling like pyrites? 
-![20231001_224852](https://github.com/ormoc2ndward/missionaries/assets/147830007/2a71fff0-cf4a-403c-895b-81ef377c2679)
+![20231001_224719](https://github.com/ormoc2ndward/missionaries/assets/147830007/f648a66f-3d67-4891-92ab-3307ea5eefdb)
+After Interviews. Happy yarn. 1zt time namin jan and now favorite place na namin kasi masirammm!! 💖 🤤 sulit pati 
+![20231001_224852](https://github.com/ormoc2ndward/missionaries/assets/147830007/042e0f3c-0f86-493f-99ef-9638ed4ba05a)
+Grabe pasensya antagal ko na talaga daeh nag update tagal nato peroo yun kasama ang WML and nag teach kami sa Plan of Salvation, nag drawing ako nyan paunawa di ko alam 😅 
+![1000006906](https://github.com/ormoc2ndward/missionaries/assets/147830007/c4fe0b38-4323-4e38-9986-0e4ae1a6521a)
+![1000006716](https://github.com/ormoc2ndward/missionaries/assets/147830007/5c26f4c6-e0d4-414a-a077-d57f6cc32788)
+Bago ma accident. 
+![1000006920](https://github.com/ormoc2ndward/missionaries/assets/147830007/25d0f6cb-7850-4a12-9215-952b90ba0b90)
+Reactivate namin pero challenge. Last time seen char.
+![1000006885](https://github.com/ormoc2ndward/missionaries/assets/147830007/d70096cc-c7ed-4f62-bce1-7b2acaa74f78)
+
+💜💜
+Oct. 2 - 8 (gen cone ♥️ ⛑️)
+.5 safely 
+![1000007448](https://github.com/ormoc2ndward/missionaries/assets/147830007/b0882cf1-b68d-4f31-89a6-7dfa38d5f149)
+remake
+![20231003_100121](https://github.com/ormoc2ndward/missionaries/assets/147830007/67b40f8b-a786-4e67-aa40-e9da000181a8)
+Agter DCM ganda 🫡
+![20231005_104326](https://github.com/ormoc2ndward/missionaries/assets/147830007/65ea1549-67fe-4f92-a4d5-a9096ac46904)
+Wworkkkk workkk 🐕 🛷 🐶-milo
+![20231011_233442](https://github.com/ormoc2ndward/missionaries/assets/147830007/a5684c1e-b8eb-43a5-94b1-60860e19ba39)
+I 🍔 Labo
+![20231005_212650](https://github.com/ormoc2ndward/missionaries/assets/147830007/98f2160a-7540-4dbf-a8bd-dbf6ee8fb0bf)
+General Conference. 
+![Uploading 20231008_090338.jpg…]()
+eme eme 😆 
+![20231008_112339](https://github.com/ormoc2ndward/missionaries/assets/147830007/94a00690-357e-42a2-a369-f016bdb11641)
+
+Oct. 9 - 15 (stake 🍦🌲🍧)
+GADAN, nahawa? maulan napala dito @everyone 😄
+![20231011_122529](https://github.com/ormoc2ndward/missionaries/assets/147830007/d4635f66-5962-47ed-b1a7-6317f5f4e2d6)
+Stake Connnnn 
+![20231022_235837](https://github.com/ormoc2ndward/missionaries/assets/147830007/0e2d5bc1-7769-4e84-8c58-1b1acb3a63c5)
+MTC comp 🐳🐳🐳 
+![1000008132](https://github.com/ormoc2ndward/missionaries/assets/147830007/b178313a-8c8a-4a94-a2fb-cfecffd7ba3d)
+BiSAkols
+![1000007694](https://github.com/ormoc2ndward/missionaries/assets/147830007/6b5e48d1-5abc-40dd-9224-1e4b1d1b4ee0)
+miss my 1st area
+![1000008135](https://github.com/ormoc2ndward/missionaries/assets/147830007/e2ac6e30-9c85-4746-9c78-d59f786c26aa)
+Ok so di ko talaga inexpect na makita ko ulit yung 1st area peeps ko. Sobrang sarap mafeel yung love nila sa akin kaso 1st time ko ito. Kaya di ko alam na magpicture sa iba pang members. Di ko rin alam bakit stretched yung pic 😑 pero ansayaaa makita progressing yung ward<3
+![1000008136](https://github.com/ormoc2ndward/missionaries/assets/147830007/5c113637-5f3a-4617-b13b-393ae4717552)
+
+Oct. 16 - 22 (transferwekk)
+Picture² kasi baka may malipat.
+![1000008137](https://github.com/ormoc2ndward/missionaries/assets/147830007/9c3d5114-c685-46e4-9f88-7fc99b6e6f9c)
+Aesthetician Proselyting 
+![1000008138](https://github.com/ormoc2ndward/missionaries/assets/147830007/cac51d1c-fbd3-4446-ab09-86d314eec9ca)
+Grabe unity 🤝🫣
+![1000008139](https://github.com/ormoc2ndward/missionaries/assets/147830007/a8359b58-7cf0-424a-b40a-987c2c2f1262)
+Yesterday<retained>. Brother Reymark and Kuya Jhay² 
+![1000008140](https://github.com/ormoc2ndward/missionaries/assets/147830007/24360e27-7da8-4de8-b91f-f5e50fc3e67a)
+
+Invite ko kayo na maisama sila sa Prayers nyo po 🙏 
+
+PBDs po namin sila at sobrang Astig yung Faith na meron sila at patuloy po kami tumutulong sa kanila na mastrengthen po ito 😊😊
+
+
+Ingat Po kayo palagi Brothers and Sisters. Miss kona kayo </3 
+
+
+Elder Gaviola 
+
+ng 
+
+Philippines Naga Mission 🇵🇭 
+![chin_up_by_kokecit_derq42w-fullview](https://github.com/ormoc2ndward/missionaries/assets/147830007/58b9b789-7de0-49e1-af4d-c30442f2df91)
+
+____________________________________________________________________________________________________
+
+10-23-2023
+
+SISTER CANDELARIO
+
+
+📣 下午好！
+
+This week was pretty packed because of exchanges, district attack, baptisms and just the usual missionary stresses. 🫠 But even with all the stuff we had to do, at the end of the day you still feel satisfied knowing that you did work in the Lord's vineyard. 
+
+
+Here's a few lines from Elder W. Mark Bassett's talk last April 2023:
+
+"My impression is that the Savior expects us to do all we can do, and He will do what only He can do.
+
+We know that “faith [in the Lord Jesus Christ] is a principle of action” and “miracles do not produce faith, but strong faith is developed by obedience to the gospel of Jesus Christ. In other words, faith comes by righteousness.” As we strive to act righteously by making and keeping sacred covenants and applying the doctrine of Christ in our lives, our faith will not only be sufficient to carry us to the fourth day, but with the Lord’s help we will also be capable of moving stones that are in our path, arising from despair, and loosening ourselves of all that binds us. While the Lord expects us to “do all things that lie in our power,” remember that He will provide needed help in all these things as we trust in Him." 😊
+
+
+
+Btw, every photo has emoji captions so be warned. 😆
+
+
+
+Kitakits next time,
+
+Sister Candelario 
+
+![1000004303](https://github.com/ormoc2ndward/missionaries/assets/147830007/78ec8966-012c-4a57-a456-0465983647ce)
+![1000004231](https://github.com/ormoc2ndward/missionaries/assets/147830007/9cb10bc7-618b-408a-ad4a-323f1215e7a0)
+![1000004230](https://github.com/ormoc2ndward/missionaries/assets/147830007/9d3c7c35-aa87-42f9-a094-b2b9a90158b8)
+![1000004225](https://github.com/ormoc2ndward/missionaries/assets/147830007/b62d1ca1-59d0-4cb2-a3f6-792088b85523)
+![1000004222](https://github.com/ormoc2ndward/missionaries/assets/147830007/86657380-31f7-42e2-8374-bce53904b30a)
+![1000004245](https://github.com/ormoc2ndward/missionaries/assets/147830007/e9b18e8c-b9c4-4d08-aac5-8fe997e677ad)
+![1000004247](https://github.com/ormoc2ndward/missionaries/assets/147830007/fea18de5-1b5d-41af-8876-6e72fed7cb35)
+![1000004251](https://github.com/ormoc2ndward/missionaries/assets/147830007/7fab1bc1-c4f7-4923-a574-9375e650d08e)
+![1000004299](https://github.com/ormoc2ndward/missionaries/assets/147830007/cae591f5-e418-4c7f-b1d0-73539847308e)
+![1000004252](https://github.com/ormoc2ndward/missionaries/assets/147830007/1b1d8a48-f64b-48b7-adb5-f9c614e23574)
+![1000004305](https://github.com/ormoc2ndward/missionaries/assets/147830007/70c03430-3b7f-4880-b2ee-b73212f7b94a)
+![1000004319](https://github.com/ormoc2ndward/missionaries/assets/147830007/ddb5299a-35c0-4660-a0d0-ab66c3fef340)
+![1000004320](https://github.com/ormoc2ndward/missionaries/assets/147830007/124b7c4a-4f4f-40e7-8a4d-62e08abb32bb)
+![1000004329](https://github.com/ormoc2ndward/missionaries/assets/147830007/7406798f-2cd1-43c8-a4d6-e16a9ef7564a)
+![1000004332](https://github.com/ormoc2ndward/missionaries/assets/147830007/15f28981-a051-411c-b264-3644ab8e3bb7)
+![1000004334](https://github.com/ormoc2ndward/missionaries/assets/147830007/fdf0b60e-082e-4560-9cbf-b25eab966a05)
+
 
 
