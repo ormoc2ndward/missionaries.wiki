@@ -189,5 +189,143 @@ ng
 Philippines Naga Mission 🇵🇭 
 ![chin_up_by_kokecit_derq42w-fullview](https://github.com/ormoc2ndward/missionaries/assets/147830007/58b9b789-7de0-49e1-af4d-c30442f2df91)
 
+____________________________________________________________________________________________________
+10-23-2023
+
+SISTER MATA
+
+See you after 4 weeks! 🫡😂
+![2](https://github.com/ormoc2ndward/missionaries/assets/147830007/48a295f4-5545-4938-b8bc-742300a45242)
+![2](https://github.com/ormoc2ndward/missionaries/assets/147830007/b5105da8-3141-424e-a927-8abfcf5b4750)
+![2](https://github.com/ormoc2ndward/missionaries/assets/147830007/97a103b6-8769-444a-b8fd-aa205cac5b16)
+![2](https://github.com/ormoc2ndward/missionaries/assets/147830007/fc1539d2-600a-4074-920a-39bce51771fe)
+![2](https://github.com/ormoc2ndward/missionaries/assets/147830007/0f72c2a3-2aab-45f6-abd3-15a4b8606fd9)
+![2](https://github.com/ormoc2ndward/missionaries/assets/147830007/5d37be09-72e1-4d25-a205-ca6d1f108501)
+![2](https://github.com/ormoc2ndward/missionaries/assets/147830007/c03f5977-5400-4b3b-bdac-98b3d7a80828)
+
+Kitakits nalang daw ta niya puhon 😁
+
+____________________________________________________________________________________________________
+10-23-2023
+
+SISTER GAVIOLA
+
+Hello everyone!
+
+
+Here I am again happy to share with you how my past week has been. It's been a fulfilling week because we recognize progress in our goals. Last DCM our District Leader challenged us to achieve 30 NPBT and to our surprise we achieved it last minute yesterday.  Despite the 15 NPBT standard, I guess he just wants to challenge us if we really could do it. I didn't think we could achieve it since we were focusing on our progressing people. I am still grateful for the inspiration of our DL because I was able to take part in improving myself in OYM and Home to Home Contacting. 
+
+💗 Mi familia PDAY 💗
+![1000022393](https://github.com/ormoc2ndward/missionaries/assets/147830007/7e891e07-1560-4b1b-a20e-8ab084e7b4d2)
+After DCM snaps 
+![1000022904](https://github.com/ormoc2ndward/missionaries/assets/147830007/829d8676-6278-4535-9b0f-eccb5d187bca)
+![1000022488](https://github.com/ormoc2ndward/missionaries/assets/147830007/0027a5ec-cb1f-43d4-afa7-e5a384fe72b7)
+![1000022906](https://github.com/ormoc2ndward/missionaries/assets/147830007/94587b85-03f4-4625-b922-d5866bae38bd)
+Teaching Appointment of Sister Riza 
+![1000022914](https://github.com/ormoc2ndward/missionaries/assets/147830007/239107f2-177f-41b9-9a15-3985c079e506)
+![1000022907](https://github.com/ormoc2ndward/missionaries/assets/147830007/36bc5f6b-e087-4191-a9d4-5cf9ec47359c)
+I also want to share that we have a worker for 2 days. I really strive to achieve the principle that I'll be focusing on the past week which is the opportunity to teach with members. It was a wonderful experience. I really do miss having a worker. I am happy that we got to invite a worker. 
+
+Yes we have a worker already!!! Finally HAHAHA!
+![1000022908](https://github.com/ormoc2ndward/missionaries/assets/147830007/809bdd8e-f8d6-4800-b7c8-edebcff490b1)
+She's Sister Aiza Golde. She's also preparing for her full-time mission and guess what? She'll be serving in my home mission. Philippines Tacloban Mission! Haha to my homeward, if ever she'll be assigned there I know you'll take good care of her and surely feed with appointments hahaha. 
+![1000022909](https://github.com/ormoc2ndward/missionaries/assets/147830007/ee512e65-82da-410d-bfa9-8adca5533d02)
+Lamon series begins  🥲🥹🤣
+![1000022911](https://github.com/ormoc2ndward/missionaries/assets/147830007/968201b8-d509-498e-b4e3-6ee5abec063e)
+![1000022912](https://github.com/ormoc2ndward/missionaries/assets/147830007/542c0398-81e1-4765-ba33-b9ac85c27df6)
+Finding and Return Appointments 
+![1000022737](https://github.com/ormoc2ndward/missionaries/assets/147830007/fc9399bc-f588-4d76-b57d-96762aabb252)
+
+Most awaited day of Brother Godinez 
+
+October 21,2023
+
+
+The successful part of my week is the baptism of Brother John Carl Godinez. It was really a spiritual experience where we could feel how powerful his conversion and testimony is. Our hearts do rejoice in witnessing this wise, humble, smart young man entering into the waters of baptism.
+
+
+ Looking back to our first teaching appointment with him. He was very receptive and always excited in every teaching appointment. The first time that we invited him to church, he came. I didn't knew that my first Sunday here in Malaybalay was also the time he first attended church. We also knew that he skipped his Sunday classes just to attend church. How grateful and happy I am to witness his conversion. It not only inspires me but to all the members who attended his baptismal service. He's really a golden seeker of truth. God's perfect timing, ready to harvest. How great our joy is to bring one soul unto Him. 
+
+WELCOME TO HIS FOLD BROTHER GODINEZ!
+![1000022768](https://github.com/ormoc2ndward/missionaries/assets/147830007/f31d1a0f-b8b9-481a-b397-923bc0ba707d)
+![1000022766](https://github.com/ormoc2ndward/missionaries/assets/147830007/a056b1e2-e932-48f9-abd0-703ef2099371)
+![1000022771](https://github.com/ormoc2ndward/missionaries/assets/147830007/b5a34e8f-f722-462d-83c6-1fe5c042b111)
+What a great blessing and opportunity to be part of the Lord’s great and marvelous work. To share the Gospel of Jesus Christ that can give love, comfort, and blessings of eternities. The testimony of Brother Godinez in his baptism was really wonderful. He had never been baptized to a church and he was grateful to be baptized at the true church of Jesus Christ. We can really see in him that he knew that his decision was the best. 
+Sabbath Day 
+![1000022854](https://github.com/ormoc2ndward/missionaries/assets/147830007/bbab487d-1eee-4af2-b653-0921da260952)
+
+Before I end this email, happy 8 months to me! Shesh I didn't think that I've been here for that long already.  Missionary work has been a blessing in my life. Forever grateful to my Heavenly Father, his Son Jesus Christ, and to have you all together with my missionary journey. 
+
+
+Till next email! 
+
+Amping mo pirme 😊💗
+
+![1000022905](https://github.com/ormoc2ndward/missionaries/assets/147830007/9d0dd842-909a-4d15-8010-08b3abe37043)
+Serving with love,
+
+Sister Gaviola 
+
+Philippines Cagayan De Oro Mission 
+
+February 2023 - August 2024
+
+
+Malaybalay 2nd Branch 
+
+Malaybalay, Bukidnon 
+____________________________________________________________________________________________________
+10-23-2023
+
+SISTER CANDELARIO
+
+📣 下午好！
+
+This week was pretty packed because of exchanges, district attack, baptisms and just the usual missionary stresses. 🫠 But even with all the stuff we had to do, at the end of the day you still feel satisfied knowing that you did work in the Lord's vineyard. 
+
+
+Here's a few lines from Elder W. Mark Bassett's talk last April 2023:
+
+"My impression is that the Savior expects us to do all we can do, and He will do what only He can do.
+
+We know that “faith [in the Lord Jesus Christ] is a principle of action” and “miracles do not produce faith, but strong faith is developed by obedience to the gospel of Jesus Christ. In other words, faith comes by righteousness.” As we strive to act righteously by making and keeping sacred covenants and applying the doctrine of Christ in our lives, our faith will not only be sufficient to carry us to the fourth day, but with the Lord’s help we will also be capable of moving stones that are in our path, arising from despair, and loosening ourselves of all that binds us. While the Lord expects us to “do all things that lie in our power,” remember that He will provide needed help in all these things as we trust in Him." 😊
+
+
+
+Btw, every photo has emoji captions so be warned. 😆
+
+
+
+Kitakits next time,
+
+Sister Candelario 
+
+![1000004303](https://github.com/ormoc2ndward/missionaries/assets/147830007/12f59b61-1fdc-4b07-9db0-c3fe433f0c93)
+![1000004231](https://github.com/ormoc2ndward/missionaries/assets/147830007/34f61c99-601a-43d2-bf87-a5412e9ffca1)
+![1000004230](https://github.com/ormoc2ndward/missionaries/assets/147830007/2e9d4779-0c5c-4a3c-bf9b-2f5eddec62ea)
+![1000004225](https://github.com/ormoc2ndward/missionaries/assets/147830007/6536cf4c-8093-498a-9f13-c5c6662843dc)
+![1000004222](https://github.com/ormoc2ndward/missionaries/assets/147830007/d856097a-10c4-4e51-b02d-3ff9fefcaff5)
+![1000004245](https://github.com/ormoc2ndward/missionaries/assets/147830007/38fec02a-770c-482b-a038-5c04f4879443)
+![1000004247](https://github.com/ormoc2ndward/missionaries/assets/147830007/00963906-9072-4d43-94c2-4f032c0b0e78)
+![1000004251](https://github.com/ormoc2ndward/missionaries/assets/147830007/324d6195-4cc3-40ec-bee5-5703de700878)
+![1000004299](https://github.com/ormoc2ndward/missionaries/assets/147830007/c4bf7fb2-e73b-4080-b83b-ad04adb8c6c6)
+![1000004252](https://github.com/ormoc2ndward/missionaries/assets/147830007/9cb297eb-e8b8-4a10-9491-95360b2f2a34)
+![1000004305](https://github.com/ormoc2ndward/missionaries/assets/147830007/0eb2bf7f-84b6-43b5-8e6d-17d5f60c33da)
+![1000004319](https://github.com/ormoc2ndward/missionaries/assets/147830007/4db95cce-4d15-4013-bffe-75efa8d3dbda)
+![1000004320](https://github.com/ormoc2ndward/missionaries/assets/147830007/4d01bdd1-874d-4336-aded-a87ce8115dad)
+![1000004329](https://github.com/ormoc2ndward/missionaries/assets/147830007/b014218b-6758-418c-9e2d-af8ba3415ac8)
+![1000004332](https://github.com/ormoc2ndward/missionaries/assets/147830007/ed33fe33-ed5f-43df-a3b9-c2c9de84fe78)
+![1000004334](https://github.com/ormoc2ndward/missionaries/assets/147830007/56b7f4bd-b0af-4f90-8d2e-29b80813e25f)
+![1000004359](https://github.com/ormoc2ndward/missionaries/assets/147830007/3d37cc8c-a6ce-43c1-a7eb-d0fbcc55f5c1)
+![1000004363](https://github.com/ormoc2ndward/missionaries/assets/147830007/faac1fd3-4fb5-4261-8b8d-e852387ce4a9)
+![1000004373](https://github.com/ormoc2ndward/missionaries/assets/147830007/50f8f4fd-1f29-47ee-bc6a-4cef360a0083)
+![1000004374](https://github.com/ormoc2ndward/missionaries/assets/147830007/c3c829e2-6570-4b68-af79-1f101738d012)
+![1000004620](https://github.com/ormoc2ndward/missionaries/assets/147830007/897a37f5-f8ac-4669-97b0-bdf802c96581)
+![1000004389](https://github.com/ormoc2ndward/missionaries/assets/147830007/cc22ef45-1a9c-48cc-9519-2f7900efe42a)
+![1000004387](https://github.com/ormoc2ndward/missionaries/assets/147830007/44bf05ac-4eba-46f2-b884-c9399e5b750a)
+![1000004578](https://github.com/ormoc2ndward/missionaries/assets/147830007/428ad1a0-ec98-4f10-ab00-f852eb57996c)
+![1000004583](https://github.com/ormoc2ndward/missionaries/assets/147830007/1e17a15a-c5c0-4adb-8511-9171a4c36f59)
+![1000004607](https://github.com/ormoc2ndward/missionaries/assets/147830007/2ca8c961-38b4-4ac2-8228-ccf517defdb8)
+
 
 
